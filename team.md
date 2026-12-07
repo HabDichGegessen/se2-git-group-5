@@ -5,8 +5,9 @@
 Backflash-Files (BFF)
 
 ## Teammotto
-Der Morgen macht den Meister.
 
+Ente gut, alles gut. 
+Der Morgen macht den Meister.
 Teamwork makes the dreamwork
 
 ## Lieblings-IDE

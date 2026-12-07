@@ -4,7 +4,7 @@
 Backflash-Files (BFF)
 
 ## Teammotto
-Effezient sein, macht dich nicht klein. 
+Der Morgen macht den Meister.
 
 ## Lieblings-IDE
 Visual-Studio Code

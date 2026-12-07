@@ -1,13 +1,13 @@
 # Unser Team
 
 ## Teamname
-TBD
+Backflash-Files (BFF)
 
 ## Teammotto
-TBD
+Effezient sein, macht dich nicht klein. 
 
 ## Lieblings-IDE
-TBD
+Visual-Studio Code
 
 ## Mitglieder
 Pro Person eine Datei im Ordner members/.

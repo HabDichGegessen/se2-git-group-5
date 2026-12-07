@@ -11,6 +11,7 @@ Teamwork makes the dreamwork
 ## Lieblings-IDE
 
 Visual-Studio Code
+VS Code
 
 ## Mitglieder
 

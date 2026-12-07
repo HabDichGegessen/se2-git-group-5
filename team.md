@@ -10,8 +10,7 @@ Teamwork makes the dreamwork
 
 ## Lieblings-IDE
 
-Visual-Studio Code
-VS Code
+VS Code und IntelliJ IDEA
 
 ## Mitglieder
 

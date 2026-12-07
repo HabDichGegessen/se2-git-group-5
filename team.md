@@ -1,13 +1,17 @@
 # Unser Team
 
 ## Teamname
+
 Backflash-Files (BFF)
 
 ## Teammotto
-Effezient sein, macht dich nicht klein. 
+
+Teamwork makes the dreamwork
 
 ## Lieblings-IDE
-IntelliJ IDEA
+
+VS Code und IntelliJ IDEA
 
 ## Mitglieder
+
 Pro Person eine Datei im Ordner members/.

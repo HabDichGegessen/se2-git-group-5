@@ -7,7 +7,7 @@ Backflash-Files (BFF)
 Effezient sein, macht dich nicht klein. 
 
 ## Lieblings-IDE
-Visual-Studio Code
+IntelliJ IDEA
 
 ## Mitglieder
 Pro Person eine Datei im Ordner members/.
